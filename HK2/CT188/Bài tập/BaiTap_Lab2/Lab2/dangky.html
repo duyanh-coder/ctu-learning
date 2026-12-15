@@ -1,0 +1,58 @@
+<!-- Họ tên: Châu Duy Anh -->
+<!-- MSSV:   DC26V7X108   -->
+ 
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Đăng Ký Thành Viên</title>
+    <link rel="icon" href="images/favicon.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header id="top">
+    <img id="header-img1" src="images/header-img1.png" alt="">
+    <img id="header-img2" src="images/header-img2.png" alt="">
+    <img id="header-img3" src="images/header-img3.png" alt="">
+    <a href="trangchu.html"><img src="images/logo.png" alt="Freeeze"></a>
+    <nav>
+        <a href="trangchu.html">Trang Chủ</a>
+        <a href="gioithieu.html">Giới Thiệu</a>
+        <a href="sanpham.html">Sản Phẩm</a>
+        <a href="tintuc.html">Tin Tức</a>
+        <a href="dangnhap.html">Đăng Nhập</a>
+        <a href="dangky.html">Đăng Ký</a>
+        <a href="lienhe.html">Liên Hệ</a>
+        <div class="search-container">
+            <form method="get" action="#">
+                <input id="search" type="text" name="search" placeholder="Nhập nội dung cần tìm..." aria-label="Tìm kiếm">
+                <i class="fa fa-search icon-white" aria-hidden="true"></i>
+                <i class="fa fa-shopping-cart icon-pink" aria-hidden="true"></i>
+            </form>
+        </div>
+    </nav>
+</header>
+<main class="one-col">
+<form class="member-form" method="post" action="#" enctype="multipart/form-data">
+    <h1>ĐĂNG KÝ</h1>
+    <div class="input-container"><label for="email" aria-label="Email"><i class="fa fa-envelope icon-white"></i></label><input class="input-field" id="email" type="email" name="email" placeholder="Vui lòng nhập email" required></div>
+    <div class="input-container"><label for="psw" aria-label="Mật khẩu"><i class="fa fa-key icon-white"></i></label><input class="input-field" id="psw" type="password" name="psw" placeholder="Vui lòng nhập mật khẩu" required></div>
+    <div class="input-container"><label for="psw-repeat" aria-label="Nhập lại mật khẩu"><i class="fa fa-key icon-white"></i></label><input class="input-field" id="psw-repeat" type="password" name="psw-repeat" placeholder="Vui lòng nhập lại mật khẩu" required></div>
+    <div class="input-container"><i class="fa fa-users icon-white" aria-label="Cấp độ thành viên"></i><input id="type_silver" type="radio" name="memberType" value="silver" checked><label for="type_silver">Bạc</label><input id="type_gold" type="radio" name="memberType" value="gold"><label for="type_gold">Vàng</label><input id="type_platinum" type="radio" name="memberType" value="platinum"><label for="type_platinum">Bạch Kim</label></div>
+    <div class="input-container"><label for="avatar" aria-label="Ảnh đại diện"><i class="fa fa-id-badge icon-white"></i></label><input class="input-field" id="avatar" type="file" name="avatar" accept="image/*"></div>
+    <div>Thông qua việc tạo tài khoản, bạn đồng ý với <a href="#">Điều khoản &amp; Quyền riêng tư của chúng tôi</a>.</div>
+    <button type="submit" class="btn">Đăng Ký</button> <button type="reset" class="btn">Hủy</button>
+</form>
+</main>
+<footer>
+    <p>&copy; 2026 Bản quyền thuộc về FreeezeVN.
+        <a href="https://www.facebook.com/" class="social-icon" aria-label="Facebook"><i class="fa fa-facebook"></i></a>
+        <a href="https://twitter.com/" class="social-icon" aria-label="Twitter"><i class="fa fa-twitter"></i></a>
+        <a href="https://www.pinterest.com/" class="social-icon" aria-label="Pinterest"><i class="fa fa-pinterest"></i></a>
+        <a href="#top" class="gotop"><img src="images/top.png" width="60" alt="Về đầu trang"></a>
+    </p>
+</footer>
+</body>
+</html>
